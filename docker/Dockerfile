@@ -6,7 +6,7 @@ RUN composer require dodo-it/entity-generator
 
 # get latest sha with commands:
 # docker buildx imagetools inspect php:8.5-cli-trixie
-FROM php:8.5-cli-trixie@sha256:54d82ff9be6bd198145e90c917fc9b2e24230b42e52def8deb3554baf61c451a
+FROM php:8.6-cli-trixie@sha256:9bc69093cdff73d2dcf12bc34f4c308b8496a27dc3e6a4d0c332877289c6bf13
 
 RUN docker-php-ext-install pdo pdo_mysql && docker-php-ext-enable pdo_mysql
 
